@@ -1,0 +1,129 @@
+/* Color Variables for Ateon Kiosk Application */
+:root {
+  /* Primary Brand Colors */
+  --color-primary: #5c6bc0;
+  --color-primary-light: #E7E9FF;
+  --color-primary-dark: #26418f;
+  --color-primary-hover: rgba(92, 107, 192, 0.2);
+  --color-primary-active: #4251D2;
+  --color-primary-darker: #4a5bb8;
+
+  /* Secondary Colors */
+  --color-secondary: #1989fa;
+  --color-secondary-light: #66b3ff;
+  --color-secondary-dark: #0056b3;
+  --color-secondary-hover: rgba(25, 137, 250, 0.3);
+
+  /* Background Colors */
+  --color-bg-primary: #f5f7fa;
+  --color-bg-secondary: #ffffff;
+  --color-bg-card: #ffffff;
+  --color-bg-overlay: rgba(255, 255, 255, 0.2);
+  --color-bg-light-gray: #f8f9fa;
+  --color-bg-medium-gray: #e9ecef;
+
+  /* Text Colors */
+  --color-text-primary: #333333;
+  --color-text-secondary: #666666;
+  --color-text-muted: #999999;
+  --color-text-white: #ffffff;
+  --color-text-inverse: #ffffff;
+
+  /* Border Colors */
+  --color-border-light: #e0e0e0;
+  --color-border-medium: #cccccc;
+  --color-border-dark: #999999;
+  --color-border-focus: #5c6bc0;
+  --color-border-lighter: #f0f0f0;
+
+  /* Shadow Colors */
+  --color-shadow-light: rgba(0, 0, 0, 0.1);
+  --color-shadow-medium: rgba(0, 0, 0, 0.15);
+  --color-shadow-dark: rgba(0, 0, 0, 0.2);
+  --color-shadow-primary: rgba(92, 107, 192, 0.2);
+
+  /* State Colors */
+  --color-success: #4caf50;
+  --color-success-light: #81c784;
+  --color-success-dark: #388e3c;
+  --color-warning: #ffc107;
+  --color-warning-light: #ffdb4d;
+  --color-warning-dark: #cc9a00;
+  --color-error: #f44336;
+  --color-error-light: #ff7961;
+  --color-error-dark: #ba000d;
+  --color-info: #2196f3;
+  --color-info-light: #64b5f6;
+  --color-info-dark: #1976d2;
+
+  /* Interactive Colors */
+  --color-hover: #5c6bc0;
+  --color-active: #26418f;
+  --color-disabled: #cccccc;
+  --color-disabled-text: #999999;
+
+  /* Gradient Colors */
+  --gradient-primary: linear-gradient(135deg, #5c6bc0 0%, #26418f 100%);
+  --gradient-secondary: linear-gradient(135deg, #1989fa 0%, #0056b3 100%);
+  --gradient-success: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+  --gradient-warm: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+  --gradient-cool: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+
+  /* Logo and Branding */
+  --color-logo-bg: #333333;
+  --color-logo-text: #ffffff;
+
+  /* Dining Option Specific Colors */
+  --color-dine-in-accent: #ff6b35;
+  --color-takeout-accent: #4caf50;
+  --color-drink-accent: #4fc3f7;
+  --color-fries-accent: #ffc107;
+  --color-sauce-accent: #f44336;
+}
+
+/* Dark Theme Variables (Optional for future use) */
+[data-theme="dark"] {
+  --color-bg-primary: #1a1a1a;
+  --color-bg-secondary: #2d2d2d;
+  --color-bg-card: #3d3d3d;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #cccccc;
+  --color-text-muted: #999999;
+  --color-border-light: #555555;
+  --color-border-medium: #666666;
+  --color-border-dark: #777777;
+}
+
+/* High Contrast Theme (Accessibility) */
+[data-theme="high-contrast"] {
+  --color-primary: #000000;
+  --color-secondary: #ffffff;
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #000000;
+  --color-text-primary: #000000;
+  --color-text-secondary: #ffffff;
+  --color-border-light: #000000;
+  --color-hover: #000000;
+}
+
+/* Responsive Color Adjustments */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Automatically adjust for system dark mode preference */
+    --color-shadow-light: rgba(255, 255, 255, 0.1);
+    --color-shadow-medium: rgba(255, 255, 255, 0.15);
+    --color-shadow-dark: rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* Print Styles */
+@media print {
+  :root {
+    --color-primary: #000000;
+    --color-secondary: #000000;
+    --color-bg-primary: #ffffff;
+    --color-bg-secondary: #ffffff;
+    --color-text-primary: #000000;
+    --color-text-secondary: #000000;
+  }
+}

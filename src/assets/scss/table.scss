@@ -1,0 +1,127 @@
+.logo {
+  width: 40px;
+}
+.table-container {
+  background: #fff url("@/assets/bg/kiosk-bg.png") center/cover no-repeat;
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll;
+}
+
+.header {
+  height: 30vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.header__title {
+  margin: 4.5rem 0 0 0;
+  font-size: 2rem !important;
+  font-weight: bold;
+  padding: 0 2rem !important;
+}
+.container-body {
+  height: 30vh;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.table-form {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
+  justify-items: center;
+  align-items: center;
+}
+
+.table-form__field {
+  margin: 1rem 0;
+  padding: 1rem;
+  box-shadow: 0px 0px 30px 0px #0000001a;
+  border-radius: 16px;
+  font-size: 1rem;
+  width: 55%;
+  justify-self: center;
+}
+.table-form__actions {
+  width: 70%;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.table-form__actions-btn {
+  width: 35%;
+  padding: 2rem !important;
+  border-radius: 16px !important;
+  margin: 0 0.25rem;
+  font-size: 1rem;
+}
+
+@media screen and (min-width: 600px) and (max-width: 1079px) {
+  .logo {
+    width: 60px;
+  }
+
+  .header__title {
+    font-size: 2.3rem !important;
+  }
+
+  .table-form__field {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    font-size: 1.3rem;
+  }
+
+  .table-form__actions-btn {
+    width: 35%;
+    padding: 2.5rem !important;
+    font-size: 1.3rem;
+  }
+}
+@media screen and (min-width: 1080px) {
+  .table-container {
+    padding: 1.5rem 3rem;
+  }
+  .logo {
+    width: 130px;
+  }
+  .table-container {
+    overflow: hidden;
+  }
+
+  .header__title {
+    font-size: 6rem !important;
+  }
+
+  .table-form__field {
+    margin: 5rem 0;
+    padding: 2rem;
+    font-size: 2.6rem;
+    width: 55%;
+  }
+
+  .table-form__actions {
+    width: 50%;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .table-form__actions-btn {
+    width: 40%;
+    padding: 3rem !important;
+    border-radius: 30px !important;
+    margin: 0 0.5rem;
+    font-size: 2rem;
+  }
+}

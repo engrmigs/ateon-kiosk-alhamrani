@@ -1,0 +1,151 @@
+/* CSS Variables for dynamic scaling */
+:root {
+  --kiosk-scale-factor: 1;
+  --kiosk-font-scale: 1;
+  --kiosk-spacing-scale: 1;
+  --kiosk-screen-width: 100vw;
+  --kiosk-screen-height: 100vh;
+  --is-kiosk-mode: 0;
+}
+
+/* Force portrait mode only for large kiosk displays */
+.force-portrait {
+  @media screen and (min-width: 1920px) and (orientation: landscape) {
+    transform: rotate(90deg);
+    transform-origin: left top;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100vh;
+    height: 100vw;
+    overflow-x: hidden;
+  }
+}
+
+/* Base responsive scaling - works for both kiosk and regular screens */
+.kiosk-responsive {
+  /* Base font scaling */
+  font-size: calc(1rem * var(--kiosk-font-scale));
+  
+  /* Responsive text sizes */
+  .text-h1 { font-size: calc(3rem * var(--kiosk-font-scale)) !important; }
+  .text-h2 { font-size: calc(2.5rem * var(--kiosk-font-scale)) !important; }
+  .text-h3 { font-size: calc(2rem * var(--kiosk-font-scale)) !important; }
+  .text-h4 { font-size: calc(1.75rem * var(--kiosk-font-scale)) !important; }
+  .text-h5 { font-size: calc(1.5rem * var(--kiosk-font-scale)) !important; }
+  .text-h6 { font-size: calc(1.25rem * var(--kiosk-font-scale)) !important; }
+  .text-body-1 { font-size: calc(1rem * var(--kiosk-font-scale)) !important; }
+  .text-body-2 { font-size: calc(0.9rem * var(--kiosk-font-scale)) !important; }
+  .text-caption { font-size: calc(0.8rem * var(--kiosk-font-scale)) !important; }
+  
+  /* Responsive component heights */
+  .category-card {
+    min-height: calc(120px * var(--kiosk-scale-factor));
+    padding: calc(16px * var(--kiosk-spacing-scale));
+    font-size: calc(1rem * var(--kiosk-font-scale));
+  }
+  
+  .popular-item-card {
+    min-height: calc(160px * var(--kiosk-scale-factor));
+    padding: calc(12px * var(--kiosk-spacing-scale));
+    font-size: calc(0.9rem * var(--kiosk-font-scale));
+  }
+  
+  /* Responsive button sizes */
+  .v-btn {
+    min-height: calc(40px * var(--kiosk-scale-factor));
+    font-size: calc(0.9rem * var(--kiosk-font-scale));
+    
+    &.v-btn--size-large {
+      min-height: calc(56px * var(--kiosk-scale-factor));
+      font-size: calc(1rem * var(--kiosk-font-scale));
+    }
+    
+    &.v-btn--size-small {
+      min-height: calc(32px * var(--kiosk-scale-factor));
+      font-size: calc(0.8rem * var(--kiosk-font-scale));
+    }
+  }
+}
+
+/* Kiosk mode specific enhancements */
+.kiosk-mode.kiosk-responsive {
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  
+  /* Disable zoom */
+  touch-action: manipulation;
+  -ms-touch-action: manipulation;
+  
+  /* Hide scrollbars in kiosk mode */
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  
+  /* Larger touch targets for kiosk */
+  .category-card {
+    min-height: calc(150px * var(--kiosk-scale-factor));
+  }
+  
+  .popular-item-card {
+    min-height: calc(180px * var(--kiosk-scale-factor));
+  }
+  
+  .v-btn {
+    min-height: calc(48px * var(--kiosk-scale-factor));
+    
+    &.v-btn--size-large {
+      min-height: calc(64px * var(--kiosk-scale-factor));
+    }
+  }
+}
+
+/* Regular desktop mode - ensure usable defaults */
+@media screen and (min-width: 1024px) and (max-width: 1919px) {
+  .kiosk-responsive:not(.kiosk-mode) {
+    .category-card {
+      min-height: 100px;
+    }
+    
+    .popular-item-card {
+      min-height: 140px;
+    }
+    
+    .v-container {
+      max-width: 1200px !important;
+      margin: 0 auto;
+    }
+  }
+}
+
+/* Mobile and tablet fallbacks */
+@media screen and (max-width: 1023px) {
+  .kiosk-responsive {
+    .category-card {
+      min-height: 80px;
+    }
+    
+    .popular-item-card {
+      min-height: 120px;
+    }
+  }
+}
+
+/* Container width adjustments */
+.kiosk-responsive {
+  .v-container {
+    width: 100%;
+    padding: calc(8px * var(--kiosk-spacing-scale));
+  }
+  
+  .overflow-y-auto {
+    overflow-x: hidden !important;
+  }
+}

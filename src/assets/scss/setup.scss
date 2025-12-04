@@ -1,0 +1,193 @@
+.container-body {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  background-color: #fff;
+  width: 80vw;
+  border-radius: 16px;
+  padding: 30px 15px;
+  flex-direction: column;
+  box-shadow: 0px 4px 20px 0px #0000001f;
+  margin-top: 100px;
+}
+
+.setup-title {
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+}
+.setup-label,
+.setup-subtitle {
+  font-size: 15px;
+}
+
+.setup-subtitle {
+  text-align: center;
+  margin-top: 10px;
+  padding: 0 20px;
+}
+
+.setup-required {
+  color: red;
+}
+.setup-field {
+  padding: unset;
+
+  border: unset !important;
+
+  :deep(.van-field__body) {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+}
+
+.setup-phone {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.mobile-code {
+  border: unset;
+}
+.setup-phone-code {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 0;
+  border: 0px;
+}
+.setup-submit {
+  margin: 20px 0 0 0;
+}
+
+.version {
+  padding: 10px 0px;
+  font-size: 12px;
+  color: #fff;
+  text-align: center;
+}
+.default-container {
+  background: #fff url("@/assets/bg/kiosk-violet-bg.png") center/cover no-repeat;
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  justify-content: flex-start;
+}
+
+.disabled-text {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: default;
+}
+
+/* Tablet */
+@media screen and (min-width: 600px) and (max-width: 1079px) {
+  .container-body {
+    width: 60vw;
+    padding: 2rem 1.5rem;
+    margin-top: 15vh;
+  }
+
+  .setup-title {
+    font-size: 2rem;
+  }
+
+  .setup-label,
+  .setup-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .setup-subtitle {
+    margin-top: 1.5rem;
+    padding: 0 1.5rem;
+  }
+
+  .setup-field {
+    :deep(.van-field__body) {
+      padding: 1.2rem;
+      font-size: 1.1rem;
+    }
+  }
+
+  .setup-phone-code {
+    font-size: 1.1rem;
+  }
+
+  .setup-submit {
+    margin: 1.5rem 0 0 0;
+    padding: 1.2rem 0;
+    font-size: 1.3rem;
+  }
+
+  :deep(.van-field__error-message) {
+    font-size: 1rem;
+    padding: 0.5rem 0;
+  }
+
+  .version {
+    padding: 0.8rem 0px;
+    font-size: 1rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1080px) {
+  .otp-field {
+    margin: 4rem 0;
+  }
+  .container-body {
+    padding: 3rem;
+    border-radius: 24px;
+    margin-top: 20vh;
+  }
+
+  .setup-title {
+    font-size: 4rem;
+  }
+
+  .setup-label,
+  .setup-subtitle {
+    font-size: 2rem;
+  }
+  .setup-subtitle {
+    margin-top: 3rem;
+  }
+  .setup-field {
+    padding: unset;
+
+    border: unset !important;
+
+    :deep(.van-field__body) {
+      padding: 2rem;
+      border: 1px solid #ccc;
+      border-radius: 16px;
+      font-size: 2rem;
+    }
+  }
+
+  .setup-phone-code {
+    font-size: 2rem;
+  }
+  .setup-submit {
+    margin: 2rem 0 0 0;
+    padding: 2rem 0;
+    font-size: 2.5rem;
+  }
+
+  :deep(.van-field__error-message) {
+    font-size: 2rem;
+    padding: 1rem 0;
+  }
+
+  .version {
+    padding: 1rem 0px;
+    font-size: 1.8rem;
+    color: #fff;
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ateon Kiosk</string>
+    <string name="title_activity_main">Ateon Kiosk</string>
+    <string name="package_name">com.alhamrani.au_kiosk</string>
+    <string name="custom_url_scheme">com.alhamrani.au_kiosk</string>
+</resources>

@@ -1,0 +1,68 @@
+{
+  "languages": {
+    "languages": "Languages",
+    "english": "English",
+    "arabic": "Arabic"
+  },
+  "back": "Back",
+  "setup": {
+    "supervisor login": "Supervisor Login",
+    "store code": "Store Code",
+    "mobile number": "Mobile Number",
+    "enter store code": "Enter Store Code",
+    "enter mobile number": "Enter Mobile Number",
+    "required field": "This field is required",
+    "proceed": "Proceed",
+    "change store": "Change Store"
+  },
+  "otp": {
+    "enter one time pin": "Enter One Time Pin",
+    "the one-time pin verification sent to your mobile number": "The one-time pin verification sent to your mobile number",
+    "didnt receive a verification code": "Didn't receive a verification code?",
+    "resend code": "Resend Code",
+    "resend otp code in": "Resend OTP code in"
+  },
+  "welcome": {
+    "welcome to": "Welcome to"
+  },
+  "default": {
+    "where would you like to eat": "Where would you like to eat?",
+    "dine in": "Dine In",
+    "take away": "Take Away"
+  },
+
+  "home": {
+    "add to bag": "Add to bag",
+    "item added to bag": "Item added to bag",
+    "your total has been updated": "Your total has been updated",
+    "choose": "Choose",
+    "checkout": "Checkout",
+    "start over": "Start over",
+    "total": "Total",
+    "add ons": "Add Ons"
+  },
+  "cart": {
+    "my order": "My Order",
+    "taxable sales": "Taxable Sales",
+    "tax amount": "Tax Amount",
+    "discount amount": "Discount Amount"
+  },
+  "table": {
+    "enter your table number": "Enter your table number",
+    "table number": "Table Number",
+    "clear": "Clear",
+    "confirm": "Confirm"
+  },
+  "pay": {
+    "how would you like to pay": "How would you like to pay?",
+    "pay here": "Pay Here",
+    "cashless": "Cashless",
+    "pay at the counter": "Pay at the counter",
+    "cash": "Cash"
+  },
+  "thankyou": {
+    "thank you": "Thank You!",
+    "proceed to counter for payment": "Please proceed to the counter for your payment.",
+    "your order no": "Your Order no."
+  }
+}

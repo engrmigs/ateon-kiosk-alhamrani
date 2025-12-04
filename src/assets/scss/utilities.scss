@@ -1,0 +1,37 @@
+// Responsive Breakpoints
+// Mobile: < 600px (default)
+// Tablet: 600px - 1079px
+// Desktop: >= 1080px
+
+// Tablet-specific utilities
+@media screen and (min-width: 600px) and (max-width: 1079px) {
+  // Typography
+  .tablet-text-sm { font-size: 0.875rem; }
+  .tablet-text-base { font-size: 1rem; }
+  .tablet-text-lg { font-size: 1.125rem; }
+  .tablet-text-xl { font-size: 1.25rem; }
+  .tablet-text-2xl { font-size: 1.5rem; }
+  .tablet-text-3xl { font-size: 1.875rem; }
+  .tablet-text-4xl { font-size: 2.25rem; }
+  
+  // Spacing
+  .tablet-p-1 { padding: 0.5rem; }
+  .tablet-p-2 { padding: 1rem; }
+  .tablet-p-3 { padding: 1.5rem; }
+  .tablet-p-4 { padding: 2rem; }
+  
+  .tablet-m-1 { margin: 0.5rem; }
+  .tablet-m-2 { margin: 1rem; }
+  .tablet-m-3 { margin: 1.5rem; }
+  .tablet-m-4 { margin: 2rem; }
+  
+  // Layout
+  .tablet-flex-col { flex-direction: column; }
+  .tablet-flex-row { flex-direction: row; }
+  
+  // Width
+  .tablet-w-full { width: 100%; }
+  .tablet-w-1\/2 { width: 50%; }
+  .tablet-w-1\/3 { width: 33.333%; }
+  .tablet-w-2\/3 { width: 66.666%; }
+}

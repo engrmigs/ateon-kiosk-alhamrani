@@ -1,0 +1,129 @@
+.logo {
+  width: 40px;
+}
+.table-container {
+  background: #fff url("@/assets/bg/kiosk-bg.png") center/cover no-repeat;
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll;
+}
+
+.header {
+  height: 30vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.header__title {
+  margin: 4.5rem 0 0 0;
+  font-size: 2rem !important;
+  font-weight: bold;
+}
+.container-body {
+  height: 60vh;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+
+.payment-options__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  width: 50vw;
+  border-radius: 16px;
+  align-items: center;
+  box-shadow: 0px 0px 30px 0px #0000001a;
+  justify-content: space-between;
+  padding: 1rem;
+  color: #4251d2;
+  text-align: center;
+}
+.payment-options__item .van-image {
+  margin-top: 1rem;
+}
+.payment-image {
+  width: 80px;
+  height: 80px;
+}
+.payment-option__description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.payment-option__title {
+  font-size: 2rem;
+  margin-top: 1.5rem;
+
+  font-weight: 900;
+}
+.payment-option__subtitle {
+  font-size: 1rem;
+}
+
+.payment-options__item:hover {
+  background-color: #4251d2;
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+@media screen and (min-width: 600px) and (max-width: 1079px) {
+  .logo {
+    width: 60px;
+  }
+  .header__title {
+    font-size: 2.3rem !important;
+  }
+  .payment-options__item {
+    width: 35vw;
+  }
+}
+@media screen and (min-width: 1080px) {
+  .table-container {
+    padding: 1.5rem 3rem;
+  }
+  .logo {
+    width: 130px;
+  }
+
+  .table-container {
+    overflow: hidden;
+  }
+
+  .header__title {
+    font-size: 6rem !important;
+    width: 80%;
+  }
+
+  .payment-image {
+    width: unset;
+    height: unset;
+  }
+  .container-body {
+    gap: 3rem;
+  }
+
+  .payment-options__item .van-image {
+    margin-top: 2rem;
+  }
+
+  .payment-option__title {
+    font-size: 2.5rem;
+  }
+  .payment-option__subtitle {
+    font-size: 2rem;
+  }
+}

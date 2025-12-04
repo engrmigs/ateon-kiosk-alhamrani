@@ -1,0 +1,68 @@
+{
+  "languages": {
+    "languages": "اللغات",
+    "english": "إنجليزي",
+    "arabic": "عربي"
+  },
+  "back": "خلف",
+  "setup": {
+    "supervisor login": "تسجيل دخول المشرف",
+    "store code": "رمز المتجر",
+    "mobile number": "رقم الجوال",
+    "enter store code": "أدخل رمز المتجر",
+    "enter mobile number": "أدخل رقم الجوال",
+    "required field": "هذا الحقل مطلوب",
+    "proceed": "تقدم",
+    "change store": "تغيير المتجر"
+  },
+  "otp": {
+    "enter one time pin": "أدخل رمز التحقق لمرة واحدة",
+    "the one-time pin verification sent to your mobile number": "تم إرسال رمز التحقق لمرة واحدة إلى رقم جوالك",
+    "didnt receive a verification code": "لم تستلم رمز التحقق؟",
+    "resend code": "إعادة إرسال الرمز",
+    "resend otp code in": "إعادة إرسال رمز التحقق في"
+  },
+  "welcome": {
+    "welcome to": "مرحباً بكم في"
+  },
+  "default": {
+    "where would you like to eat": "أين تود أن تتناول الطعام؟",
+    "dine in": "تناول الطعام في المطعم",
+    "take away": "يسلب"
+  },
+
+  "home": {
+    "add to bag": "أضف إلى الحقيبة",
+    "item added to bag": "تمت إضافة العنصر إلى الحقيبة",
+    "your total has been updated": "تم تحديث إجماليك",
+    "choose": "يختار",
+    "checkout": "الدفع",
+    "start over": "ابدأ من جديد",
+    "total": "المجموع",
+    "add ons": "إضافات"
+  },
+  "cart": {
+    "my order": "طلبي",
+    "taxable sales": "المبيعات الخاضعة للضريبة",
+    "tax amount": "المبلغ الخاضع للضريبة",
+    "discount amount": "مبلغ الخصم"
+  },
+  "table": {
+    "enter your table number": "أدخل رقم الجدول الخاص بك",
+    "table number": "رقم الطاولة",
+    "clear": "واضح",
+    "confirm": "يتأكد"
+  },
+  "pay": {
+    "how would you like to pay": "كيف تريد الدفع؟",
+    "pay here": "ادفع هنا",
+    "cashless": "بدون نقود",
+    "pay at the counter": "الدفع عند الكاونتر",
+    "cash": "نقدي"
+  },
+  "thankyou": {
+    "thank you": "شكرًا لك!",
+    "proceed to counter for payment": "يرجى التوجه إلى العداد للدفع.",
+    "your order no": "رقم طلبك"
+  }
+}

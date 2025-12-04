@@ -1,0 +1,21 @@
+{
+  "/": {
+    "title": "Ateon - Home",
+    "default": {
+      "title": "Ateon - Home",
+      "description": "Ateon - Home"
+    },
+    "facebookexternalhit": {
+      "og:url": "",
+      "og:title": "Ateon - Home",
+      "og:description": "Ateon - Home",
+      "og:image": ""
+    },
+    "twitterbot": {
+      "twitter:url": "",
+      "twitter:title": "Ateon - Home",
+      "twitter:description": "Ateon - Home",
+      "twitter:image": ""
+    }
+  }
+}

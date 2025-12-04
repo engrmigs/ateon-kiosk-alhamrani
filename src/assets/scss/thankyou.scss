@@ -1,0 +1,214 @@
+.logo {
+  width: 40px;
+}
+.table-container {
+  background: #fff url("@/assets/bg/kiosk-bg.png") center/cover no-repeat;
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll;
+}
+
+.header {
+  height: 42vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.header__title {
+  margin: 4.5rem 0 0 0;
+  font-size: 2rem !important;
+  font-weight: bold;
+}
+
+.header__subtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  line-height: 1rem;
+}
+.container-body {
+  height: 58vh;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  gap: 50px;
+}
+
+.table-number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  width: 50vw;
+  border-radius: 16px;
+  align-items: center;
+  box-shadow: 0px 0px 30px 0px #0000001a;
+  justify-content: flex-start;
+  padding: 1rem;
+  font-weight: 900;
+}
+.table-number .van-image {
+  margin-top: 2rem;
+}
+
+.table-number__title {
+  font-size: 1rem;
+  margin-top: 1rem;
+  font-weight: 900;
+}
+
+.table-number__value {
+  margin-top: 1rem;
+  font-size: 3rem;
+  font-family: "Montserrat-Bold";
+  color: #4251d2;
+}
+
+.table-number__detail {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 1rem;
+}
+
+.table-number__qr {
+  margin: 1rem 0;
+  width: 35vw;
+}
+
+@media screen and (min-width: 600px) and (max-width: 1079px) {
+  .logo {
+    width: 60px;
+  }
+  .header__title {
+    font-size: 2.3rem !important;
+  }
+
+  .header__subtitle {
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+  }
+
+  .table-number {
+    width: 35vw;
+  }
+
+  .table-number__qr {
+    width: 30vw;
+  }
+  .table-number__title {
+    font-size: 1.8rem;
+    margin-top: 1rem;
+    font-weight: 900;
+  }
+
+  .table-number__value {
+    margin-top: 1rem;
+    font-size: 4rem;
+    font-family: "Montserrat-Bold";
+    color: #4251d2;
+  }
+}
+
+@media (min-width: 1080px) {
+  .table-container {
+    padding: 1.5rem 3rem;
+  }
+  .logo {
+    width: 130px;
+  }
+  .table-container {
+    background: #fff url("@/assets/bg/kiosk-bg.png") center/cover no-repeat;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .header {
+    height: 42vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header__title {
+    margin: 4.5rem 0 0 0;
+    font-size: 6rem !important;
+    font-weight: bold;
+  }
+
+  .header__subtitle {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+    line-height: 2.5rem;
+    width: 54%;
+  }
+  .container-body {
+    height: 60vh;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 3rem;
+  }
+
+  .table-number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    height: 18vh;
+    width: 50vw;
+    border-radius: 16px;
+    align-items: center;
+    box-shadow: 0px 0px 30px 0px #0000001a;
+    justify-content: flex-start;
+    padding: 1rem;
+    font-weight: 900;
+  }
+  .table-number .van-image {
+    margin-top: 2rem;
+  }
+
+  .table-number__title {
+    font-size: 2.5rem;
+    margin-top: 2rem;
+
+    font-weight: 900;
+  }
+
+  .table-number__value {
+    margin-top: 3rem;
+    font-size: 7rem;
+    font-family: "Montserrat-Bold";
+    color: #4251d2;
+  }
+
+  .table-number__detail {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 2rem;
+  }
+
+  .table-number__qr {
+    margin: 2.5rem 0;
+  }
+}
